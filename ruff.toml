@@ -1,0 +1,19 @@
+line-length = 100
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "D",       # brak docstringów i ich formatowanie
+    "ANN",     # brak adnotacji typów
+    "CPY001",  # brak nagłówka z prawami autorskim
+    "T201",    # użycie print()
+    "S101",    # użycie assert
+    "S311",    # użycie standardowego random
+    "PLR2004", # "magiczne liczby" w porównaniach (np. days > 7)
+    "EM101",   # tekst bezpośrednio w wyjątku
+    "TRY003",  # długie komunikaty w wyjątkach
+    "PTH123",  # użycie open() zamiast Path.open()
+    "COM812",  # konflikt z formatterem Ruffa
+    "FBT",     # flagi logiczne jako argumenty pozycyjne
+    "DTZ007",  # datetime.strptime bez strefy czasowej
+]
